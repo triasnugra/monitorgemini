@@ -1,0 +1,11 @@
+[
+  {
+    "symbol": "SOLUSDT",
+    "timeframe": "5m",
+    "signal": "NEUTRAL",
+    "confidence": 0,
+    "tanggal_analisis": "2026-11-28T04:00:00Z",
+    "tanggal_hasil_analisis": null,
+    "reason": "Menunggu Gate G5 Trigger (T1 Sweep / T4 Flip). No trigger, no trade."
+  }
+]

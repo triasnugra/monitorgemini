@@ -1,0 +1,14 @@
+{
+  "name": "monitorgemini",
+  "version": "2.1.0",
+  "type": "module",
+  "description": "MonitorGemini — 8-Engine Crypto Scalping Monitoring & Consensus Dashboard (@eliz883 Philosophy)",
+  "scripts": {
+    "sync:calendar": "node scripts/sync-calendar.mjs",
+    "aggregate": "node scripts/aggregate.mjs",
+    "build": "npm run sync:calendar && npm run aggregate"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

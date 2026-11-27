@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MonitorGemini — 8-Engine Scalping Command Center (@eliz883)</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-badge">MG</div>
+      <div>
+        <h1>MonitorGemini <span class="tag-eliz">@eliz883 Edition</span></h1>
+        <p class="subtitle">Pusat Konsensus & Validasi 8 Mesin Scalping • No Trigger, No Trade</p>
+      </div>
+    </div>
+    <div class="header-meta">
+      <div id="utc-clock" class="clock-box">UTC: --:--:--</div>
+      <div id="last-sync" class="sync-box">Sync: Memuat...</div>
+    </div>
+  </header>
+
+  <section id="macro-banner" class="macro-banner hidden"></section>
+
+  <main class="container">
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <span class="kpi-label">Sinyal Lolos Filter EliZ</span>
+        <strong id="kpi-actionable" class="kpi-value text-green">0</strong>
+        <span class="kpi-sub">Skor ≥ 68 & R:R ≥ 1.8</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Status 8 Mesin</span>
+        <strong id="kpi-machines" class="kpi-value">0 / 8</strong>
+        <span class="kpi-sub">Terhubung via GitHub</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">High-Impact Event (24j)</span>
+        <strong id="kpi-macro" class="kpi-value text-amber">AMAN</strong>
+        <span class="kpi-sub">FOMC / CPI / NFP Guard</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Winrate Journal (Taken)</span>
+        <strong id="kpi-winrate" class="kpi-value text-blue">0%</strong>
+        <span class="kpi-sub" id="kpi-journal-count">0 trade tercatat</span>
+      </div>
+    </section>
+
+    <section class="filter-bar">
+      <div class="filter-group">
+        <label for="filter-coin">Coin / Pair</label>
+        <select id="filter-coin">
+          <option value="ALL">Semua Coin</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="filter-machine">Mesin Analisis</label>
+        <select id="filter-machine">
+          <option value="ALL">Semua 8 Mesin</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="filter-tgl-analisis">Tanggal Analisis</label>
+        <input type="date" id="filter-tgl-analisis" />
+      </div>
+      <div class="filter-group">
+        <label for="filter-tgl-hasil">Tanggal Hasil Analisis</label>
+        <input type="date" id="filter-tgl-hasil" />
+      </div>
+      <div class="filter-group">
+        <label for="filter-valid-only">Mode Kualitas</label>
+        <select id="filter-valid-only">
+          <option value="VALID_ONLY">Hanya Sinyal Valid (Lolos Filter)</option>
+          <option value="ALL">Tampilkan Semua (Termasuk Invalid/No Trade)</option>
+        </select>
+      </div>
+      <button id="btn-reset-filter" class="btn-secondary">Reset Filter</button>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <div>
+          <h2>1. Konsensus Sinyal Terfilter (Aggregated Alpha)</h2>
+          <p class="panel-desc">Hanya menampilkan setup dengan konfluensi trigger, konfirmasi, dan tight invalidation.</p>
+        </div>
+      </div>
+      <div id="consensus-grid" class="consensus-grid"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <div>
+          <h2>2. Monitoring Detail 8 Mesin Scalping</h2>
+          <p class="panel-desc">Audit sinyal terbaru & riwayat per mesin beserta alasan berbasis prinsip @eliz883.</p>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Mesin</th>
+              <th>Coin</th>
+              <th>Tanggal Analisis</th>
+              <th>Tanggal Hasil</th>
+              <th>Sinyal</th>
+              <th>Skor EliZ</th>
+              <th>Entry Zone</th>
+              <th>Stop Loss</th>
+              <th>Take Profit</th>
+              <th>Alasan Internal & Audit @eliz883</th>
+            </tr>
+          </thead>
+          <tbody id="machines-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="two-col-grid">
+      <section class="panel">
+        <div class="panel-header">
+          <div>
+            <h2>3. Economic Calendar (Macro Risk Guard)</h2>
+            <p class="panel-desc">Kurangi risiko atau flat saat rilis berita high-impact.</p>
+          </div>
+        </div>
+        <div id="calendar-list" class="calendar-list"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <div>
+            <h2>4. Real-Money Trade Journal</h2>
+            <p class="panel-desc">Catat eksekusi, disiplin trigger, dan hasil aktual (tersimpan lokal + export JSON).</p>
+          </div>
+          <button id="btn-export-journal" class="btn-primary">Export journal.json</button>
+        </div>
+
+        <form id="journal-form" class="journal-form">
+          <input type="text" id="j-symbol" placeholder="Coin (mis. BTCUSDT)" required />
+          <select id="j-direction">
+            <option value="LONG">LONG</option>
+            <option value="SHORT">SHORT</option>
+          </select>
+          <input type="datetime-local" id="j-tgl-analisis" title="Tanggal Analisis" required />
+          <input type="datetime-local" id="j-tgl-hasil" title="Tanggal Hasil Analisis" />
+          <select id="j-taken">
+            <option value="YES">Diambil (Executed)</option>
+            <option value="NO">Skip (Patience)</option>
+          </select>
+          <select id="j-result">
+            <option value="PENDING">PENDING</option>
+            <option value="TP">TP (Take Profit)</option>
+            <option value="SL">SL (Stop Loss)</option>
+            <option value="BE">BE (Break Even)</option>
+          </select>
+          <input type="text" id="j-pnl" placeholder="Hasil R (mis. +2.1R / -1R)" />
+          <input type="text" id="j-notes" placeholder="Catatan setup (Sweep / Retest / Emosi)" class="span-2" required />
+          <button type="submit" class="btn-primary span-2">+ Simpan ke Journal</button>
+        </form>
+
+        <div class="table-wrap mt-12">
+          <table class="data-table compact">
+            <thead>
+              <tr>
+                <th>Coin</th>
+                <th>Tgl Analisis</th>
+                <th>Tgl Hasil</th>
+                <th>Arah</th>
+                <th>Ambil?</th>
+                <th>Hasil</th>
+                <th>Catatan</th>
+              </tr>
+            </thead>
+            <tbody id="journal-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

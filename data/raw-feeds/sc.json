@@ -1,0 +1,18 @@
+[
+  {
+    "symbol": "BTCUSDT",
+    "timeframe": "15m",
+    "signal": "LONG",
+    "confidence": 78,
+    "entry_low": 94150,
+    "entry_high": 94250,
+    "stop_loss": 93800,
+    "tp1": 95000,
+    "tanggal_analisis": "2026-11-28T03:30:00Z",
+    "tanggal_hasil_analisis": null,
+    "trigger": "Range Low Sweep & Reclaim",
+    "confirmation": "15m Bullish Close",
+    "htf_bias": "BULLISH",
+    "reason": "Range equilibrium reclaim dengan tight swing invalidation."
+  }
+]

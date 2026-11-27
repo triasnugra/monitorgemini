@@ -1,0 +1,18 @@
+[
+  {
+    "symbol": "BTCUSDT",
+    "timeframe": "15m",
+    "signal": "LONG",
+    "confidence": 82,
+    "entry_low": 94180,
+    "entry_high": 94280,
+    "stop_loss": 93820,
+    "tp1": 95100,
+    "tanggal_analisis": "2026-11-28T03:32:00Z",
+    "tanggal_hasil_analisis": null,
+    "trigger": "Monday Range Deviation + 3-Tap Wolf",
+    "confirmation": "OBV Bullish Divergence",
+    "htf_bias": "BULLISH",
+    "reason": "Liquidity deviation bawah Monday Low terkonfirmasi OBV."
+  }
+]

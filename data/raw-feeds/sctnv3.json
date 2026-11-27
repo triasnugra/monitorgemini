@@ -1,0 +1,18 @@
+[
+  {
+    "symbol": "ETHUSDT",
+    "timeframe": "15m",
+    "signal": "SHORT",
+    "confidence": 83,
+    "entry_low": 3422,
+    "entry_high": 3430,
+    "stop_loss": 3450,
+    "tp1": 3360,
+    "tanggal_analisis": "2026-11-28T03:46:00Z",
+    "tanggal_hasil_analisis": null,
+    "trigger": "Liquidity Sweep High + Retest",
+    "confirmation": "Indicator Confluence Bearish",
+    "htf_bias": "BEARISH",
+    "reason": "Liquidity sweep di atas equal highs lalu retest bersih."
+  }
+]

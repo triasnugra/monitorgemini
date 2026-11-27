@@ -1,0 +1,294 @@
+{
+  "generated_at_utc": "2026-11-28T04:00:00Z",
+  "macro_warning_active": false,
+  "eliz_principles": [
+    "No trigger, no trade \u2014 jangan pernah force entry.",
+    "Fokus pada liquidity sweep, range, key levels, dan retest.",
+    "Scalping 5m/15m dengan very tight stop & precise invalidation.",
+    "Patience is the best trade. Quality > Quantity."
+  ],
+  "machines_summary": [
+    {
+      "id": "sc",
+      "name": "SC (Core Baseline)",
+      "specialty": "Range Equilibrium & Tight Swing Invalidation",
+      "weight": 1.0,
+      "online": true,
+      "signal_count": 1
+    },
+    {
+      "id": "sctn",
+      "name": "SCTN (Confluence)",
+      "specialty": "Monday Range, 3-Tap Wolf, Liquidity Deviation & OBV",
+      "weight": 1.3,
+      "online": true,
+      "signal_count": 1
+    },
+    {
+      "id": "sctnv2",
+      "name": "SCTNv2 (Key Levels)",
+      "specialty": "Dynamic Coin Universe & Multi-TF Key Levels",
+      "weight": 1.3,
+      "online": true,
+      "signal_count": 1
+    },
+    {
+      "id": "sctnv3",
+      "name": "SCTNv3 (Indicator Suite)",
+      "specialty": "Confluence Indicator Suite & Liquidity Sweep Filter",
+      "weight": 1.4,
+      "online": true,
+      "signal_count": 1
+    },
+    {
+      "id": "sctnv4",
+      "name": "SCTNv4 (Strict Parity)",
+      "specialty": "Strict Structure + Trigger + Confirmation Gate (No Force Entry)",
+      "weight": 1.5,
+      "online": true,
+      "signal_count": 1
+    },
+    {
+      "id": "scv2",
+      "name": "SCv2 (8-Gate Pipeline)",
+      "specialty": "G0-G8 Sequential Filter (T1 Sweep, T2 Breakout, T3 Fib, T4 Flip)",
+      "weight": 1.5,
+      "online": true,
+      "signal_count": 1
+    },
+    {
+      "id": "scv5",
+      "name": "SCv5 (Setup & DataQ)",
+      "specialty": "Data Quality Guard, Setup Taxonomy & Statistical Edge",
+      "weight": 1.4,
+      "online": true,
+      "signal_count": 1
+    },
+    {
+      "id": "scv6",
+      "name": "SCv6 (Forward Verified)",
+      "specialty": "Strict Gate + Verified Entry Fill Forward Tracker",
+      "weight": 1.6,
+      "online": true,
+      "signal_count": 1
+    }
+  ],
+  "consensus_signals": [
+    {
+      "symbol": "BTCUSDT",
+      "consensus_direction": "LONG",
+      "is_actionable": true,
+      "consensus_score": 92,
+      "agreeing_count": 4,
+      "agreeing_machines": [
+        "sc",
+        "sctn",
+        "sctnv4",
+        "scv6"
+      ],
+      "entry_zone": [
+        94165,
+        94262.5
+      ],
+      "stop_loss": 93850,
+      "take_profits": [
+        95000,
+        95700
+      ],
+      "latest_tanggal_analisis": "2026-11-28T03:35:00Z",
+      "latest_tanggal_hasil_analisis": null,
+      "eliz_verdict": "4/8 mesin terkonfirmasi LONG (SC, SCTN, SCTNV4, SCV6). Setup memiliki trigger, konfirmasi, dan tight invalidation sesuai standar @eliz883."
+    },
+    {
+      "symbol": "ETHUSDT",
+      "consensus_direction": "SHORT",
+      "is_actionable": true,
+      "consensus_score": 89,
+      "agreeing_count": 2,
+      "agreeing_machines": [
+        "sctnv2",
+        "sctnv3"
+      ],
+      "entry_zone": [
+        3421,
+        3431
+      ],
+      "stop_loss": 3450,
+      "take_profits": [
+        3365
+      ],
+      "latest_tanggal_analisis": "2026-11-28T03:46:00Z",
+      "latest_tanggal_hasil_analisis": null,
+      "eliz_verdict": "2/8 mesin terkonfirmasi SHORT (SCTNV2, SCTNV3). Setup memiliki trigger, konfirmasi, dan tight invalidation sesuai standar @eliz883."
+    }
+  ],
+  "all_signals": [
+    {
+      "machine_id": "scv6",
+      "machine_name": "SCv6 (Forward Verified)",
+      "machine_weight": 1.6,
+      "symbol": "BTCUSDT",
+      "timeframe": "15m",
+      "direction": "LONG",
+      "entry_low": 94170,
+      "entry_high": 94260,
+      "stop_loss": 93850,
+      "tp_levels": [
+        95150,
+        95700
+      ],
+      "tanggal_analisis": "2026-11-28T03:35:00Z",
+      "tanggal_hasil_analisis": null,
+      "is_valid": true,
+      "status_label": "VALID LONG",
+      "eliz_score": 94,
+      "rr_ratio": 2.56,
+      "explanation": "Lolos strict gate SCv6 dengan R:R > 2.5R dan tight invalidation. \u2705 Tight stop terjaga (0.39%) \u2022 R:R sehat (2.56R ke TP1) \u2022 Trigger terdeteksi: T1 Sweep + Reclaim Key Level."
+    },
+    {
+      "machine_id": "sctnv4",
+      "machine_name": "SCTNv4 (Strict Parity)",
+      "machine_weight": 1.5,
+      "symbol": "BTCUSDT",
+      "timeframe": "15m",
+      "direction": "LONG",
+      "entry_low": 94160,
+      "entry_high": 94260,
+      "stop_loss": 93840,
+      "tp_levels": [
+        95050
+      ],
+      "tanggal_analisis": "2026-11-28T03:35:00Z",
+      "tanggal_hasil_analisis": null,
+      "is_valid": true,
+      "status_label": "VALID LONG",
+      "eliz_score": 90,
+      "rr_ratio": 2.27,
+      "explanation": "Lolos strict parity structure + trigger + confirmation. \u2705 Tight stop terjaga (0.39%) \u2022 R:R sehat (2.27R ke TP1)."
+    },
+    {
+      "machine_id": "sctnv3",
+      "machine_name": "SCTNv3 (Indicator Suite)",
+      "machine_weight": 1.4,
+      "symbol": "ETHUSDT",
+      "timeframe": "15m",
+      "direction": "SHORT",
+      "entry_low": 3422,
+      "entry_high": 3430,
+      "stop_loss": 3450,
+      "tp_levels": [
+        3360
+      ],
+      "tanggal_analisis": "2026-11-28T03:46:00Z",
+      "tanggal_hasil_analisis": null,
+      "is_valid": true,
+      "status_label": "VALID SHORT",
+      "eliz_score": 87,
+      "rr_ratio": 2.75,
+      "explanation": "Liquidity sweep di atas equal highs lalu retest bersih. \u2705 Tight stop terjaga (0.7%) \u2022 R:R sehat (2.75R ke TP1)."
+    },
+    {
+      "machine_id": "sctnv2",
+      "machine_name": "SCTNv2 (Key Levels)",
+      "machine_weight": 1.3,
+      "symbol": "ETHUSDT",
+      "timeframe": "15m",
+      "direction": "SHORT",
+      "entry_low": 3420,
+      "entry_high": 3432,
+      "stop_loss": 3452,
+      "tp_levels": [
+        3365
+      ],
+      "tanggal_analisis": "2026-11-28T03:45:00Z",
+      "tanggal_hasil_analisis": null,
+      "is_valid": true,
+      "status_label": "VALID SHORT",
+      "eliz_score": 83,
+      "rr_ratio": 2.35,
+      "explanation": "Penolakan pada 4H supply key level setelah sweep high. \u2705 Tight stop terjaga (0.76%) \u2022 R:R sehat (2.35R ke TP1)."
+    },
+    {
+      "machine_id": "sctn",
+      "machine_name": "SCTN (Confluence)",
+      "machine_weight": 1.3,
+      "symbol": "BTCUSDT",
+      "timeframe": "15m",
+      "direction": "LONG",
+      "entry_low": 94180,
+      "entry_high": 94280,
+      "stop_loss": 93820,
+      "tp_levels": [
+        95100
+      ],
+      "tanggal_analisis": "2026-11-28T03:32:00Z",
+      "tanggal_hasil_analisis": null,
+      "is_valid": true,
+      "status_label": "VALID LONG",
+      "eliz_score": 85,
+      "rr_ratio": 2.12,
+      "explanation": "Liquidity deviation bawah Monday Low terkonfirmasi OBV. \u2705 Tight stop terjaga (0.44%) \u2022 R:R sehat (2.12R ke TP1)."
+    },
+    {
+      "machine_id": "sc",
+      "machine_name": "SC (Core Baseline)",
+      "machine_weight": 1.0,
+      "symbol": "BTCUSDT",
+      "timeframe": "15m",
+      "direction": "LONG",
+      "entry_low": 94150,
+      "entry_high": 94250,
+      "stop_loss": 93800,
+      "tp_levels": [
+        95000
+      ],
+      "tanggal_analisis": "2026-11-28T03:30:00Z",
+      "tanggal_hasil_analisis": null,
+      "is_valid": true,
+      "status_label": "VALID LONG",
+      "eliz_score": 78,
+      "rr_ratio": 2.0,
+      "explanation": "Range equilibrium reclaim dengan tight swing invalidation. \u2705 Tight stop terjaga (0.42%) \u2022 R:R sehat (2.0R ke TP1)."
+    },
+    {
+      "machine_id": "scv5",
+      "machine_name": "SCv5 (Setup & DataQ)",
+      "machine_weight": 1.4,
+      "symbol": "XRPUSDT",
+      "timeframe": "15m",
+      "direction": "LONG",
+      "entry_low": 1.48,
+      "entry_high": 1.49,
+      "stop_loss": 1.44,
+      "tp_levels": [
+        1.53
+      ],
+      "tanggal_analisis": "2026-11-28T02:15:00Z",
+      "tanggal_hasil_analisis": "2026-11-28T03:50:00Z",
+      "is_valid": false,
+      "status_label": "INVALID / FILTERED OUT",
+      "eliz_score": 36,
+      "rr_ratio": 1.0,
+      "explanation": "DITOLAK FILTER ELIZ: \u26a0\ufe0f SL terlalu lebar (3.03% > batas scalping 1.5%) \u2022 R:R rendah (1.0R < minimal 1.8R)."
+    },
+    {
+      "machine_id": "scv2",
+      "machine_name": "SCv2 (8-Gate Pipeline)",
+      "machine_weight": 1.5,
+      "symbol": "SOLUSDT",
+      "timeframe": "5m",
+      "direction": "NEUTRAL",
+      "entry_low": 0,
+      "entry_high": 0,
+      "stop_loss": 0,
+      "tp_levels": [],
+      "tanggal_analisis": "2026-11-28T04:00:00Z",
+      "tanggal_hasil_analisis": null,
+      "is_valid": false,
+      "status_label": "NO TRADE / NEUTRAL",
+      "eliz_score": 0,
+      "rr_ratio": 0,
+      "explanation": "[SCV2] Tidak ada setup valid. Prinsip @eliz883: No trigger, no trade \u2014 menunggu Gate G5 Trigger."
+    }
+  ]
+}

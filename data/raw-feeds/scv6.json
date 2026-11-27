@@ -1,0 +1,19 @@
+[
+  {
+    "symbol": "BTCUSDT",
+    "timeframe": "15m",
+    "signal": "LONG",
+    "confidence": 88,
+    "entry_low": 94170,
+    "entry_high": 94260,
+    "stop_loss": 93850,
+    "tp1": 95150,
+    "tp2": 95700,
+    "tanggal_analisis": "2026-11-28T03:35:00Z",
+    "tanggal_hasil_analisis": null,
+    "trigger": "T1 Sweep + Reclaim Key Level",
+    "confirmation": "Verified Forward Entry & 15m Close",
+    "htf_bias": "BULLISH",
+    "reason": "Lolos strict gate SCv6 dengan R:R > 2.5R dan tight invalidation."
+  }
+]

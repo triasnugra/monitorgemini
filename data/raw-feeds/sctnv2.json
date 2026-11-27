@@ -1,0 +1,18 @@
+[
+  {
+    "symbol": "ETHUSDT",
+    "timeframe": "15m",
+    "signal": "SHORT",
+    "confidence": 80,
+    "entry_low": 3420,
+    "entry_high": 3432,
+    "stop_loss": 3452,
+    "tp1": 3365,
+    "tanggal_analisis": "2026-11-28T03:45:00Z",
+    "tanggal_hasil_analisis": null,
+    "trigger": "HTF Key Level Rejection",
+    "confirmation": "Bearish Engulfing 15m",
+    "htf_bias": "BEARISH",
+    "reason": "Penolakan pada 4H supply key level setelah sweep high."
+  }
+]
