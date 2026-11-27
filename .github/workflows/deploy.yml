@@ -1,0 +1,61 @@
+name: Build, Sync 8 Engines & Publish MonitorGemini
+
+on:
+  schedule:
+    - cron: "*/15 * * * *" # Otomatis jalan setiap 15 menit (UTC)
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      triggered_by:
+        description: "Nama mesin pemicu (opsional)"
+        required: false
+        default: "manual"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-monitorgemini"
+  cancel-in-progress: true
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Sync Macro Calendar & Aggregate 8 Engines
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          npm run build
+
+      - name: Commit & Push Updated Signals to Repo
+        run: |
+          git config user.name "monitorgemini-bot"
+          git config user.email "bot@monitorgemini.local"
+          git add data/aggregated-signals.json data/events.json
+          git diff --staged --quiet || git commit -m "chore(sync): update 8-engine consensus & macro guard [skip ci]"
+          git push
+
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Site Artifact (Root)
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
