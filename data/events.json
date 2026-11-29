@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-28T20:47:52.722Z",
+  "updated_at_utc": "2026-11-29T01:54:47.038Z",
   "has_24h_warning": false,
   "warning_count": 0,
   "active_warnings": [],
@@ -12,7 +12,7 @@
       "datetime_utc": "2026-12-04T13:30:00Z",
       "eliz_advice": "Waspadai liquidity hunt di 5m/15m tepat saat rilis data. Tunggu candle 15m close dan retest level.",
       "is_active_warning": false,
-      "hours_until": 136.7
+      "hours_until": 131.6
     },
     {
       "id": "cpi-2026-12",
@@ -22,7 +22,7 @@
       "datetime_utc": "2026-12-10T13:30:00Z",
       "eliz_advice": "High-impact catalyst. No trigger, no trade — jangan pasang limit order buta sebelum CPI keluar.",
       "is_active_warning": false,
-      "hours_until": 280.7
+      "hours_until": 275.6
     },
     {
       "id": "fomc-2026-12",
@@ -32,7 +32,7 @@
       "datetime_utc": "2026-12-16T19:00:00Z",
       "eliz_advice": "Volatilitas ekstrem & fakeout sweep dua arah. Kurangi size 50% atau flat 2 jam sebelum hingga 1 jam sesudah rilis.",
       "is_active_warning": false,
-      "hours_until": 430.2
+      "hours_until": 425.1
     }
   ]
 }
