@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T09:57:34.909Z",
+  "generated_at_utc": "2026-11-29T18:38:44.771Z",
   "macro_warning_active": false,
   "eliz_principles": [
     "No trigger, no trade — jangan pernah force entry.",
@@ -31,7 +31,7 @@
         "tp_levels": [
           62.9556
         ],
-        "tanggal_analisis": "2026-11-29T09:57:33.963Z",
+        "tanggal_analisis": "2026-11-29T18:38:43.873Z",
         "tanggal_hasil_analisis": null,
         "outcome": "PENDING",
         "trigger": "sweep",
@@ -70,7 +70,7 @@
           1750.63,
           1732.83
         ],
-        "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+        "tanggal_analisis": "2026-11-29T18:38:44.000Z",
         "tanggal_hasil_analisis": null,
         "outcome": "CANCELLED",
         "trigger": "deviation_reclaim",
@@ -91,7 +91,7 @@
       "specialty": "Dynamic Coin Universe & Multi-TF Key Levels",
       "weight": 1.3,
       "online": true,
-      "signal_count": 34,
+      "signal_count": 39,
       "latest_signal": {
         "machine_id": "sctnv2",
         "machine_name": "SCTNv2 (Key Levels)",
@@ -109,7 +109,7 @@
           1750.63,
           1732.83
         ],
-        "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+        "tanggal_analisis": "2026-11-29T18:38:44.093Z",
         "tanggal_hasil_analisis": null,
         "outcome": "CANCELLED",
         "trigger": "deviation_reclaim",
@@ -130,7 +130,7 @@
       "specialty": "Confluence Indicator Suite & Liquidity Sweep Filter",
       "weight": 1.4,
       "online": true,
-      "signal_count": 39,
+      "signal_count": 40,
       "latest_signal": {
         "machine_id": "sctnv3",
         "machine_name": "SCTNv3 (Indicator Suite)",
@@ -148,7 +148,7 @@
           1715.37,
           1707.4930427556822
         ],
-        "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+        "tanggal_analisis": "2026-11-29T18:38:44.216Z",
         "tanggal_hasil_analisis": null,
         "outcome": "CANCELLED",
         "trigger": "deviation_reclaim",
@@ -225,7 +225,7 @@
           1948.88145375,
           1896.8979749999999
         ],
-        "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+        "tanggal_analisis": "2026-11-29T18:38:44.492Z",
         "tanggal_hasil_analisis": null,
         "outcome": "TP1_SEBELUM_FILL",
         "trigger": "T1",
@@ -261,7 +261,7 @@
         "entry_mid": 0,
         "stop_loss": 0,
         "tp_levels": [],
-        "tanggal_analisis": "2026-11-29T09:57:34.800Z",
+        "tanggal_analisis": "2026-11-29T18:38:44.642Z",
         "tanggal_hasil_analisis": null,
         "outcome": "PENDING",
         "trigger": "",
@@ -297,7 +297,7 @@
         "entry_mid": 0,
         "stop_loss": 0,
         "tp_levels": [],
-        "tanggal_analisis": "2026-11-29T09:57:34.908Z",
+        "tanggal_analisis": "2026-11-29T18:38:44.771Z",
         "tanggal_hasil_analisis": null,
         "outcome": "PENDING",
         "trigger": "",
@@ -534,7 +534,34 @@
       "eliz_verdict": "Tidak ada mesin yang lolos filter ketat @eliz883 untuk koin ini."
     },
     {
+      "symbol": "UNIUSDT",
+      "consensus_direction": "NO TRADE",
+      "is_actionable": false,
+      "consensus_score": 0,
+      "agreeing_machines": [],
+      "conflicting_machines": [],
+      "eliz_verdict": "Tidak ada mesin yang lolos filter ketat @eliz883 untuk koin ini."
+    },
+    {
+      "symbol": "PARTIUSDT",
+      "consensus_direction": "NO TRADE",
+      "is_actionable": false,
+      "consensus_score": 0,
+      "agreeing_machines": [],
+      "conflicting_machines": [],
+      "eliz_verdict": "Tidak ada mesin yang lolos filter ketat @eliz883 untuk koin ini."
+    },
+    {
       "symbol": "ADAUSDT",
+      "consensus_direction": "NO TRADE",
+      "is_actionable": false,
+      "consensus_score": 0,
+      "agreeing_machines": [],
+      "conflicting_machines": [],
+      "eliz_verdict": "Tidak ada mesin yang lolos filter ketat @eliz883 untuk koin ini."
+    },
+    {
+      "symbol": "ENAUSDT",
       "consensus_direction": "NO TRADE",
       "is_actionable": false,
       "consensus_score": 0,
@@ -562,24 +589,6 @@
     },
     {
       "symbol": "CRCLBUSDT",
-      "consensus_direction": "NO TRADE",
-      "is_actionable": false,
-      "consensus_score": 0,
-      "agreeing_machines": [],
-      "conflicting_machines": [],
-      "eliz_verdict": "Tidak ada mesin yang lolos filter ketat @eliz883 untuk koin ini."
-    },
-    {
-      "symbol": "ENAUSDT",
-      "consensus_direction": "NO TRADE",
-      "is_actionable": false,
-      "consensus_score": 0,
-      "agreeing_machines": [],
-      "conflicting_machines": [],
-      "eliz_verdict": "Tidak ada mesin yang lolos filter ketat @eliz883 untuk koin ini."
-    },
-    {
-      "symbol": "UNIUSDT",
       "consensus_direction": "NO TRADE",
       "is_actionable": false,
       "consensus_score": 0,
@@ -614,7 +623,7 @@
       "tp_levels": [
         62.9556
       ],
-      "tanggal_analisis": "2026-11-29T09:57:33.963Z",
+      "tanggal_analisis": "2026-11-29T18:38:43.873Z",
       "tanggal_hasil_analisis": null,
       "outcome": "PENDING",
       "trigger": "sweep",
@@ -644,7 +653,7 @@
       "tp_levels": [
         6.27532
       ],
-      "tanggal_analisis": "2026-11-29T09:57:33.963Z",
+      "tanggal_analisis": "2026-11-29T18:38:43.873Z",
       "tanggal_hasil_analisis": null,
       "outcome": "PENDING",
       "trigger": "sweep",
@@ -674,7 +683,7 @@
       "tp_levels": [
         1.11797
       ],
-      "tanggal_analisis": "2026-11-29T09:57:33.963Z",
+      "tanggal_analisis": "2026-11-29T18:38:43.873Z",
       "tanggal_hasil_analisis": null,
       "outcome": "PENDING",
       "trigger": "pullback",
@@ -704,7 +713,7 @@
       "tp_levels": [
         52.1657
       ],
-      "tanggal_analisis": "2026-11-29T09:57:33.963Z",
+      "tanggal_analisis": "2026-11-29T18:38:43.873Z",
       "tanggal_hasil_analisis": null,
       "outcome": "PENDING",
       "trigger": "sweep",
@@ -734,7 +743,7 @@
       "tp_levels": [
         0.00000364957
       ],
-      "tanggal_analisis": "2026-11-29T09:57:33.963Z",
+      "tanggal_analisis": "2026-11-29T18:38:43.873Z",
       "tanggal_hasil_analisis": null,
       "outcome": "PENDING",
       "trigger": "pullback",
@@ -765,7 +774,7 @@
         1750.63,
         1732.83
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -796,7 +805,7 @@
         0.9607,
         0.9548
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -827,7 +836,7 @@
         0.654,
         0.6495755724289803
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_BE",
       "trigger": "breakout_retest",
@@ -858,7 +867,7 @@
         0.935,
         0.917
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -889,7 +898,7 @@
         67.8,
         67.555245
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "breakout_retest",
@@ -920,7 +929,7 @@
         67.15,
         66.90524500000001
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "breakout_retest",
@@ -951,7 +960,7 @@
         0.918,
         0.8842
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "breakout_retest",
@@ -982,7 +991,7 @@
         0.9073715,
         0.8977430000000001
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -1013,7 +1022,7 @@
         1715.37,
         1707.4930427556822
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -1044,7 +1053,7 @@
         0.9424,
         0.9346
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "breakout_retest",
@@ -1075,7 +1084,7 @@
         0.05636,
         0.056157
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -1106,7 +1115,7 @@
         69.93,
         69.55988173824355
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP2",
       "trigger": "deviation_reclaim",
@@ -1137,7 +1146,7 @@
         59455.31,
         59242.744394999994
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_BE",
       "trigger": "deviation_reclaim",
@@ -1168,7 +1177,7 @@
         59260,
         58990.78084827043
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -1199,7 +1208,7 @@
         68.57,
         67.33809268609465
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP2",
       "trigger": "deviation_reclaim",
@@ -1230,7 +1239,7 @@
         0.812,
         0.8086851386077232
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -1261,7 +1270,7 @@
         0.05359,
         0.05275790424792213
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -1292,7 +1301,7 @@
         59751.947,
         59117.894
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "LOSS",
       "trigger": "deviation_reclaim",
@@ -1323,7 +1332,7 @@
         0.855,
         0.812
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "LOSS",
       "trigger": "breakout_retest",
@@ -1354,7 +1363,7 @@
         0.608,
         0.6056865
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -1385,7 +1394,7 @@
         0.838,
         0.812
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "LOSS",
       "trigger": "breakout_retest",
@@ -1416,7 +1425,7 @@
         58792.37,
         58581.019
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -1447,7 +1456,7 @@
         1634.03,
         1628.09225
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "breakout_retest",
@@ -1478,7 +1487,7 @@
         0.626,
         0.608
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP2",
       "trigger": "fib_075",
@@ -1509,7 +1518,7 @@
         1.896,
         1.8840118841904945
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -1540,13 +1549,13 @@
         1.877,
         1.869
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.081Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.000Z",
       "tanggal_hasil_analisis": null,
-      "outcome": "WAITING",
+      "outcome": "CANCELLED",
       "trigger": "breakout_retest",
       "confirmation": "",
       "htf_bias": "",
-      "raw_reason": "",
+      "raw_reason": "TP1 tercapai sebelum entry terisi",
       "is_valid": false,
       "status_label": "INVALID (NO SL/TP)",
       "eliz_score": 15,
@@ -1571,7 +1580,7 @@
         1750.63,
         1732.83
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -1602,7 +1611,7 @@
         0.9607,
         0.9548
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -1633,7 +1642,7 @@
         0.654,
         0.6495755724289803
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_BE",
       "trigger": "breakout_retest",
@@ -1664,7 +1673,7 @@
         0.935,
         0.917
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -1695,7 +1704,7 @@
         67.8,
         67.555245
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "breakout_retest",
@@ -1726,7 +1735,7 @@
         67.15,
         66.90524500000001
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "breakout_retest",
@@ -1757,7 +1766,7 @@
         0.918,
         0.8842
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "breakout_retest",
@@ -1788,7 +1797,7 @@
         59751.947,
         59117.894
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "breakout_retest",
@@ -1819,7 +1828,7 @@
         1678.68675,
         1660.8735
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "breakout_retest",
@@ -1850,7 +1859,7 @@
         751.05,
         748.36704
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "breakout_retest",
@@ -1881,7 +1890,7 @@
         2.9031930000000004,
         2.872386
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "breakout_retest",
@@ -1912,7 +1921,7 @@
         700.24,
         610.67
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -1943,7 +1952,7 @@
         68.70678564950677,
         67.55357129901354
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_BE",
       "trigger": "deviation_reclaim",
@@ -1974,7 +1983,7 @@
         59390.86,
         59179.20261
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP2",
       "trigger": "breakout_retest",
@@ -2005,7 +2014,7 @@
         1669,
         1655.4278130769133
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP2",
       "trigger": "deviation_reclaim",
@@ -2036,7 +2045,7 @@
         28.11,
         27.541985507043456
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -2067,7 +2076,7 @@
         0.053719955,
         0.053149909999999995
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "LOSS",
       "trigger": "deviation_reclaim",
@@ -2098,7 +2107,7 @@
         8.6175555,
         8.526111
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "LOSS",
       "trigger": "deviation_reclaim",
@@ -2129,7 +2138,7 @@
         0.6347,
         0.6272453
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "LOSS",
       "trigger": "deviation_reclaim",
@@ -2160,7 +2169,7 @@
         0.2189,
         0.1861
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -2191,7 +2200,7 @@
         68.84637051100606,
         67.9027410220121
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "LOSS",
       "trigger": "deviation_reclaim",
@@ -2222,7 +2231,7 @@
         0.30100590000000005,
         0.2978118
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "LOSS",
       "trigger": "breakout_retest",
@@ -2253,7 +2262,7 @@
         0.30070905,
         0.2975181
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "LOSS",
       "trigger": "deviation_reclaim",
@@ -2284,7 +2293,7 @@
         60.341,
         59.99801337747771
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP2",
       "trigger": "deviation_reclaim",
@@ -2315,7 +2324,7 @@
         0.30031325,
         0.2971265
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "LOSS",
       "trigger": "deviation_reclaim",
@@ -2346,7 +2355,7 @@
         92.28,
         91.94554
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "LOSS",
       "trigger": "deviation_reclaim",
@@ -2377,7 +2386,7 @@
         59800,
         59117.894
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "breakout_retest",
@@ -2408,7 +2417,7 @@
         1676.66,
         1660.8735
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "breakout_retest",
@@ -2439,7 +2448,7 @@
         73.61451368483931,
         68.27902736967862
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "LOSS",
       "trigger": "deviation_reclaim",
@@ -2470,7 +2479,7 @@
         1634.03,
         1628.09225
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "breakout_retest",
@@ -2501,7 +2510,7 @@
         0.751,
         0.748158
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "breakout_retest",
@@ -2532,7 +2541,7 @@
         39.62,
         39.467259999999996
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "LOSS",
       "trigger": "breakout_retest",
@@ -2563,9 +2572,9 @@
         0.08109,
         0.0797009318443617
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
-      "outcome": "OPEN",
+      "outcome": "LOSS",
       "trigger": "deviation_reclaim",
       "confirmation": "",
       "htf_bias": "",
@@ -2594,7 +2603,162 @@
         545.2145,
         539.429
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.293Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
+      "tanggal_hasil_analisis": null,
+      "outcome": "OPEN",
+      "trigger": "deviation_reclaim",
+      "confirmation": "",
+      "htf_bias": "",
+      "raw_reason": "TP1 tercapai, sisa berjalan",
+      "is_valid": false,
+      "status_label": "INVALID (NO SL/TP)",
+      "eliz_score": 15,
+      "rr_ratio": 0,
+      "sl_distance_pct": 0,
+      "explanation": "DITOLAK: Sinyal tidak memiliki level invalidation (SL) atau target TP yang presisi. EliZ melarang entry tanpa titik invalidation jelas."
+    },
+    {
+      "machine_id": "sctnv2",
+      "machine_name": "SCTNv2 (Key Levels)",
+      "machine_weight": 1.3,
+      "machine_specialty": "Dynamic Coin Universe & Multi-TF Key Levels",
+      "symbol": "BNBUSDT",
+      "timeframe": "1h",
+      "direction": "SHORT",
+      "raw_confidence": 6,
+      "entry_low": 550.82,
+      "entry_high": 550.82,
+      "entry_mid": 550.82,
+      "stop_loss": 0,
+      "tp_levels": [
+        545.0363900000001,
+        539.25278
+      ],
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
+      "tanggal_hasil_analisis": null,
+      "outcome": "WAITING",
+      "trigger": "breakout_retest",
+      "confirmation": "",
+      "htf_bias": "",
+      "raw_reason": "",
+      "is_valid": false,
+      "status_label": "INVALID (NO SL/TP)",
+      "eliz_score": 15,
+      "rr_ratio": 0,
+      "sl_distance_pct": 0,
+      "explanation": "DITOLAK: Sinyal tidak memiliki level invalidation (SL) atau target TP yang presisi. EliZ melarang entry tanpa titik invalidation jelas."
+    },
+    {
+      "machine_id": "sctnv2",
+      "machine_name": "SCTNv2 (Key Levels)",
+      "machine_weight": 1.3,
+      "machine_specialty": "Dynamic Coin Universe & Multi-TF Key Levels",
+      "symbol": "UNIUSDT",
+      "timeframe": "1h",
+      "direction": "SHORT",
+      "raw_confidence": 8,
+      "entry_low": 4.622,
+      "entry_high": 4.622,
+      "entry_mid": 4.622,
+      "stop_loss": 0,
+      "tp_levels": [
+        4.51,
+        4.493823
+      ],
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
+      "tanggal_hasil_analisis": null,
+      "outcome": "OPEN",
+      "trigger": "breakout_retest",
+      "confirmation": "",
+      "htf_bias": "",
+      "raw_reason": "",
+      "is_valid": false,
+      "status_label": "INVALID (NO SL/TP)",
+      "eliz_score": 15,
+      "rr_ratio": 0,
+      "sl_distance_pct": 0,
+      "explanation": "DITOLAK: Sinyal tidak memiliki level invalidation (SL) atau target TP yang presisi. EliZ melarang entry tanpa titik invalidation jelas."
+    },
+    {
+      "machine_id": "sctnv2",
+      "machine_name": "SCTNv2 (Key Levels)",
+      "machine_weight": 1.3,
+      "machine_specialty": "Dynamic Coin Universe & Multi-TF Key Levels",
+      "symbol": "PARTIUSDT",
+      "timeframe": "15m",
+      "direction": "LONG",
+      "raw_confidence": 7,
+      "entry_low": 0.04,
+      "entry_high": 0.04,
+      "entry_mid": 0.04,
+      "stop_loss": 0,
+      "tp_levels": [
+        0.0423,
+        0.04269682540028481
+      ],
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
+      "tanggal_hasil_analisis": null,
+      "outcome": "WAITING",
+      "trigger": "deviation_reclaim",
+      "confirmation": "",
+      "htf_bias": "",
+      "raw_reason": "",
+      "is_valid": false,
+      "status_label": "INVALID (NO SL/TP)",
+      "eliz_score": 15,
+      "rr_ratio": 0,
+      "sl_distance_pct": 0,
+      "explanation": "DITOLAK: Sinyal tidak memiliki level invalidation (SL) atau target TP yang presisi. EliZ melarang entry tanpa titik invalidation jelas."
+    },
+    {
+      "machine_id": "sctnv2",
+      "machine_name": "SCTNv2 (Key Levels)",
+      "machine_weight": 1.3,
+      "machine_specialty": "Dynamic Coin Universe & Multi-TF Key Levels",
+      "symbol": "ADAUSDT",
+      "timeframe": "1h",
+      "direction": "SHORT",
+      "raw_confidence": 7,
+      "entry_low": 0.1421,
+      "entry_high": 0.1421,
+      "entry_mid": 0.1421,
+      "stop_loss": 0,
+      "tp_levels": [
+        0.14,
+        0.13911590000000001
+      ],
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
+      "tanggal_hasil_analisis": null,
+      "outcome": "OPEN",
+      "trigger": "deviation_reclaim",
+      "confirmation": "",
+      "htf_bias": "",
+      "raw_reason": "",
+      "is_valid": false,
+      "status_label": "INVALID (NO SL/TP)",
+      "eliz_score": 15,
+      "rr_ratio": 0,
+      "sl_distance_pct": 0,
+      "explanation": "DITOLAK: Sinyal tidak memiliki level invalidation (SL) atau target TP yang presisi. EliZ melarang entry tanpa titik invalidation jelas."
+    },
+    {
+      "machine_id": "sctnv2",
+      "machine_name": "SCTNv2 (Key Levels)",
+      "machine_weight": 1.3,
+      "machine_specialty": "Dynamic Coin Universe & Multi-TF Key Levels",
+      "symbol": "ENAUSDT",
+      "timeframe": "1h",
+      "direction": "SHORT",
+      "raw_confidence": 8,
+      "entry_low": 0.0986,
+      "entry_high": 0.0986,
+      "entry_mid": 0.0986,
+      "stop_loss": 0,
+      "tp_levels": [
+        0.0964,
+        0.09529609184715339
+      ],
+      "tanggal_analisis": "2026-11-29T18:38:44.093Z",
       "tanggal_hasil_analisis": null,
       "outcome": "OPEN",
       "trigger": "deviation_reclaim",
@@ -2625,7 +2789,7 @@
         1715.37,
         1707.4930427556822
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -2656,7 +2820,7 @@
         787.59,
         784.62683
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "breakout_retest",
@@ -2687,7 +2851,7 @@
         0.9424,
         0.9346
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "breakout_retest",
@@ -2718,7 +2882,7 @@
         0.05636,
         0.056157
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -2749,7 +2913,7 @@
         0.671,
         0.6685216500000001
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "breakout_retest",
@@ -2780,7 +2944,7 @@
         0.1471,
         0.1465140211523009
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -2811,7 +2975,7 @@
         9.011,
         8.924
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -2842,7 +3006,7 @@
         5.125,
         4.85
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "breakout_retest",
@@ -2873,7 +3037,7 @@
         69.93,
         69.55988173824355
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP2",
       "trigger": "deviation_reclaim",
@@ -2904,7 +3068,7 @@
         59455.31,
         59242.744394999994
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_BE",
       "trigger": "deviation_reclaim",
@@ -2935,7 +3099,7 @@
         695.84,
         610.67
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -2966,7 +3130,7 @@
         59260,
         58990.78084827043
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -2997,7 +3161,7 @@
         2.862,
         2.789
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -3028,7 +3192,7 @@
         30.2,
         29.99001082163333
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "LOSS",
       "trigger": "deviation_reclaim",
@@ -3059,7 +3223,7 @@
         5.848,
         5.816778755173252
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -3090,7 +3254,7 @@
         48.12,
         47.94752
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "breakout_retest",
@@ -3121,7 +3285,7 @@
         68.57,
         67.33809268609465
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP2",
       "trigger": "deviation_reclaim",
@@ -3152,7 +3316,7 @@
         0.2147,
         0.1861
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "LOSS",
       "trigger": "deviation_reclaim",
@@ -3183,7 +3347,7 @@
         704.88,
         700.0725093157134
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -3214,7 +3378,7 @@
         543.26,
         535.6297182552738
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP2",
       "trigger": "deviation_reclaim",
@@ -3245,7 +3409,7 @@
         0.09541898676412303,
         0.09213797352824604
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP2",
       "trigger": "deviation_reclaim",
@@ -3276,7 +3440,7 @@
         4.577,
         4.534727999999999
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "breakout_retest",
@@ -3307,7 +3471,7 @@
         0.05359,
         0.05275790424792213
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -3338,7 +3502,7 @@
         0.6281,
         0.6258572
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -3369,7 +3533,7 @@
         8.58,
         8.385105108276951
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -3400,7 +3564,7 @@
         0.1396,
         0.13901799999999997
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -3431,7 +3595,7 @@
         59751.947,
         59117.894
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "LOSS",
       "trigger": "deviation_reclaim",
@@ -3462,7 +3626,7 @@
         754.7974121623402,
         743.0348243246804
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -3493,7 +3657,7 @@
         0.29991757500000005,
         0.2965351500000001
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "LOSS",
       "trigger": "deviation_reclaim",
@@ -3524,7 +3688,7 @@
         48.752665,
         48.235330000000005
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP2",
       "trigger": "deviation_reclaim",
@@ -3555,7 +3719,7 @@
         93.42106248316114,
         91.28212496632226
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -3586,7 +3750,7 @@
         92.28,
         91.94554
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "LOSS",
       "trigger": "deviation_reclaim",
@@ -3617,7 +3781,7 @@
         58792.37,
         58581.019
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "deviation_reclaim",
@@ -3648,7 +3812,7 @@
         1634.03,
         1628.09225
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "CANCELLED",
       "trigger": "breakout_retest",
@@ -3679,7 +3843,7 @@
         43.36,
         39.62
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "LOSS",
       "trigger": "breakout_retest",
@@ -3710,13 +3874,13 @@
         545.0363900000001,
         539.25278
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
-      "outcome": "WAITING",
+      "outcome": "CANCELLED",
       "trigger": "breakout_retest",
       "confirmation": "",
       "htf_bias": "",
-      "raw_reason": "",
+      "raw_reason": "TP1 tercapai sebelum entry terisi",
       "is_valid": false,
       "status_label": "INVALID (NO SL/TP)",
       "eliz_score": 15,
@@ -3741,13 +3905,13 @@
         2.87,
         2.859731
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
-      "outcome": "WAITING",
+      "outcome": "CANCELLED",
       "trigger": "breakout_retest",
       "confirmation": "",
       "htf_bias": "",
-      "raw_reason": "",
+      "raw_reason": "TP1 tercapai sebelum entry terisi",
       "is_valid": false,
       "status_label": "INVALID (NO SL/TP)",
       "eliz_score": 15,
@@ -3772,9 +3936,9 @@
         0.0663,
         0.06600197910183207
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
-      "outcome": "WAITING",
+      "outcome": "LOSS",
       "trigger": "deviation_reclaim",
       "confirmation": "",
       "htf_bias": "",
@@ -3803,10 +3967,41 @@
         0.08508,
         0.08109
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.421Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
+      "tanggal_hasil_analisis": null,
+      "outcome": "LOSS",
+      "trigger": "deviation_reclaim",
+      "confirmation": "",
+      "htf_bias": "",
+      "raw_reason": "",
+      "is_valid": false,
+      "status_label": "INVALID (NO SL/TP)",
+      "eliz_score": 15,
+      "rr_ratio": 0,
+      "sl_distance_pct": 0,
+      "explanation": "DITOLAK: Sinyal tidak memiliki level invalidation (SL) atau target TP yang presisi. EliZ melarang entry tanpa titik invalidation jelas."
+    },
+    {
+      "machine_id": "sctnv3",
+      "machine_name": "SCTNv3 (Indicator Suite)",
+      "machine_weight": 1.4,
+      "machine_specialty": "Confluence Indicator Suite & Liquidity Sweep Filter",
+      "symbol": "PARTIUSDT",
+      "timeframe": "15m",
+      "direction": "SHORT",
+      "raw_confidence": 7,
+      "entry_low": 0.04,
+      "entry_high": 0.04,
+      "entry_mid": 0.04,
+      "stop_loss": 0,
+      "tp_levels": [
+        0.0394,
+        0.0375
+      ],
+      "tanggal_analisis": "2026-11-29T18:38:44.216Z",
       "tanggal_hasil_analisis": null,
       "outcome": "WAITING",
-      "trigger": "deviation_reclaim",
+      "trigger": "breakout_retest",
       "confirmation": "",
       "htf_bias": "",
       "raw_reason": "",
@@ -3864,7 +4059,7 @@
         1948.88145375,
         1896.8979749999999
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_SEBELUM_FILL",
       "trigger": "T1",
@@ -3895,7 +4090,7 @@
         79.94245125,
         77.95895999999999
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "SL",
       "trigger": "T2",
@@ -3926,7 +4121,7 @@
         1.0188341625,
         0.99799875
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "SL",
       "trigger": "T1",
@@ -3957,7 +4152,7 @@
         79.0745175,
         77.95895999999999
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP2",
       "trigger": "T2",
@@ -3988,7 +4183,7 @@
         1896.8979749999999,
         1878.9389999999999
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_SEBELUM_FILL",
       "trigger": "T1",
@@ -4019,7 +4214,7 @@
         0.9582788999999999,
         0.9366681
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "LIMIT_TIDAK_TERISI",
       "trigger": "T1",
@@ -4050,7 +4245,7 @@
         63935.3266875,
         63351.659999999996
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "SL",
       "trigger": "T1",
@@ -4081,7 +4276,7 @@
         70.3801725,
         69.53475
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "LIMIT_TIDAK_TERISI",
       "trigger": "T1",
@@ -4112,7 +4307,7 @@
         65032.5,
         64289.778825
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_SEBELUM_FILL",
       "trigger": "T1",
@@ -4143,7 +4338,7 @@
         591.5856449999999,
         588.4941
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_SEBELUM_FILL",
       "trigger": "T1",
@@ -4174,7 +4369,7 @@
         1812.1956449999998,
         1795.327215
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_SEBELUM_FILL",
       "trigger": "T1",
@@ -4205,7 +4400,7 @@
         0.9473234249999999,
         0.9366681
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "SL",
       "trigger": "T1",
@@ -4236,7 +4431,7 @@
         0.05852925,
         0.058169069999999996
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "SL",
       "trigger": "T1",
@@ -4267,7 +4462,7 @@
         63936.962504999996,
         63634.801499999994
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "SL",
       "trigger": "T1",
@@ -4298,7 +4493,7 @@
         64111.869914999996,
         63367.668
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "SL",
       "trigger": "T1",
@@ -4329,7 +4524,7 @@
         1816.1015969999999,
         1804.531815
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_SEBELUM_FILL",
       "trigger": "T1",
@@ -4360,7 +4555,7 @@
         73.55676,
         72.986475
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "SL",
       "trigger": "T1",
@@ -4391,7 +4586,7 @@
         1774.4267699999998,
         1752.265695
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_SEBELUM_FILL",
       "trigger": "T1",
@@ -4422,7 +4617,7 @@
         1774.4267699999998,
         1752.265695
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "SL",
       "trigger": "T1",
@@ -4453,7 +4648,7 @@
         73.81438875,
         73.33664999999999
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_SEBELUM_FILL",
       "trigger": "T1",
@@ -4484,7 +4679,7 @@
         576.288,
         573.50268804
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "SL",
       "trigger": "T1",
@@ -4515,7 +4710,7 @@
         1774.4267699999998,
         1764.9920549999997
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_SEBELUM_FILL",
       "trigger": "T1",
@@ -4546,7 +4741,7 @@
         1752.265695,
         1738.6817864399998
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_SEBELUM_FILL",
       "trigger": "T1",
@@ -4577,7 +4772,7 @@
         1749.754685,
         1763.227945
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "SL",
       "trigger": "T1",
@@ -4608,7 +4803,7 @@
         72.35615999999999,
         71.565765
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_SEBELUM_FILL",
       "trigger": "T1",
@@ -4639,7 +4834,7 @@
         572.2779959999999,
         566.283
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_SEBELUM_FILL",
       "trigger": "T1",
@@ -4670,7 +4865,7 @@
         0.9237116249999999,
         0.9158849135999999
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "SL",
       "trigger": "T1",
@@ -4701,7 +4896,7 @@
         69.67482,
         68.77436999999999
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "SL",
       "trigger": "T1",
@@ -4732,7 +4927,7 @@
         551.4055649999999,
         548.223975
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TIME",
       "trigger": "T1",
@@ -4763,7 +4958,7 @@
         70.428101663335,
         70.954505
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_SEBELUM_FILL",
       "trigger": "T1",
@@ -4794,7 +4989,7 @@
         1718.6789099999999,
         1699.6343924999999
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_SEBELUM_FILL",
       "trigger": "T1",
@@ -4825,7 +5020,7 @@
         551.4055649999999,
         549.13693125
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "SL",
       "trigger": "T2",
@@ -4856,7 +5051,7 @@
         61237.17078374999,
         60793.771694999996
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_SEBELUM_FILL",
       "trigger": "T1",
@@ -4887,7 +5082,7 @@
         71.865915,
         71.15556
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "SL",
       "trigger": "T1",
@@ -4918,7 +5113,7 @@
         555.527625,
         551.4055649999999
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "SL",
       "trigger": "T1",
@@ -4949,7 +5144,7 @@
         59896.493279999995,
         59526.6334425
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_SEBELUM_FILL",
       "trigger": "T1",
@@ -4980,7 +5175,7 @@
         545.962845,
         541.540635
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP2",
       "trigger": "T1",
@@ -5011,7 +5206,7 @@
         69.72595291333501,
         70.714625
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "SL",
       "trigger": "T1",
@@ -5042,7 +5237,7 @@
         537.6687,
         524.91482625
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_SEBELUM_FILL",
       "trigger": "T1",
@@ -5073,7 +5268,7 @@
         0.9019507499999999,
         0.895971762
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_SEBELUM_FILL",
       "trigger": "T1",
@@ -5104,7 +5299,7 @@
         61026.498,
         60598.294004999996
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_SEBELUM_FILL",
       "trigger": "T1",
@@ -5135,7 +5330,7 @@
         1707.3059200000002,
         1726.1015175
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "SL",
       "trigger": "T1",
@@ -5166,7 +5361,7 @@
         559.5071137499999,
         556.147935
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_SEBELUM_FILL",
       "trigger": "T1",
@@ -5197,7 +5392,7 @@
         70.785375,
         70.45771124999999
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "SL",
       "trigger": "T1",
@@ -5228,7 +5423,7 @@
         72.25610999999999,
         71.87592
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "SL",
       "trigger": "T1",
@@ -5259,7 +5454,7 @@
         0.97641155,
         0.983508
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP2",
       "trigger": "T2",
@@ -5290,7 +5485,7 @@
         1649.9245499999997,
         1641.0011305199998
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "TP1_SEBELUM_FILL",
       "trigger": "T1",
@@ -5321,7 +5516,7 @@
         548.19396,
         545.9028149999999
       ],
-      "tanggal_analisis": "2026-11-29T09:57:34.715Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.492Z",
       "tanggal_hasil_analisis": null,
       "outcome": "SL",
       "trigger": "T1",
@@ -5349,7 +5544,7 @@
       "entry_mid": 0,
       "stop_loss": 0,
       "tp_levels": [],
-      "tanggal_analisis": "2026-11-29T09:57:34.800Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.642Z",
       "tanggal_hasil_analisis": null,
       "outcome": "PENDING",
       "trigger": "",
@@ -5377,7 +5572,7 @@
       "entry_mid": 0,
       "stop_loss": 0,
       "tp_levels": [],
-      "tanggal_analisis": "2026-11-29T09:57:34.800Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.642Z",
       "tanggal_hasil_analisis": null,
       "outcome": "PENDING",
       "trigger": "",
@@ -5405,7 +5600,7 @@
       "entry_mid": 0,
       "stop_loss": 0,
       "tp_levels": [],
-      "tanggal_analisis": "2026-11-29T09:57:34.800Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.642Z",
       "tanggal_hasil_analisis": null,
       "outcome": "PENDING",
       "trigger": "",
@@ -5433,7 +5628,7 @@
       "entry_mid": 0,
       "stop_loss": 0,
       "tp_levels": [],
-      "tanggal_analisis": "2026-11-29T09:57:34.800Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.642Z",
       "tanggal_hasil_analisis": null,
       "outcome": "PENDING",
       "trigger": "",
@@ -5461,7 +5656,7 @@
       "entry_mid": 0,
       "stop_loss": 0,
       "tp_levels": [],
-      "tanggal_analisis": "2026-11-29T09:57:34.800Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.642Z",
       "tanggal_hasil_analisis": null,
       "outcome": "PENDING",
       "trigger": "",
@@ -5489,7 +5684,7 @@
       "entry_mid": 0,
       "stop_loss": 0,
       "tp_levels": [],
-      "tanggal_analisis": "2026-11-29T09:57:34.800Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.642Z",
       "tanggal_hasil_analisis": null,
       "outcome": "PENDING",
       "trigger": "",
@@ -5517,7 +5712,7 @@
       "entry_mid": 0,
       "stop_loss": 0,
       "tp_levels": [],
-      "tanggal_analisis": "2026-11-29T09:57:34.800Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.642Z",
       "tanggal_hasil_analisis": null,
       "outcome": "PENDING",
       "trigger": "",
@@ -5545,7 +5740,7 @@
       "entry_mid": 0,
       "stop_loss": 0,
       "tp_levels": [],
-      "tanggal_analisis": "2026-11-29T09:57:34.800Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.642Z",
       "tanggal_hasil_analisis": null,
       "outcome": "PENDING",
       "trigger": "",
@@ -5573,7 +5768,7 @@
       "entry_mid": 0,
       "stop_loss": 0,
       "tp_levels": [],
-      "tanggal_analisis": "2026-11-29T09:57:34.800Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.642Z",
       "tanggal_hasil_analisis": null,
       "outcome": "PENDING",
       "trigger": "",
@@ -5601,7 +5796,7 @@
       "entry_mid": 0,
       "stop_loss": 0,
       "tp_levels": [],
-      "tanggal_analisis": "2026-11-29T09:57:34.800Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.642Z",
       "tanggal_hasil_analisis": null,
       "outcome": "PENDING",
       "trigger": "",
@@ -5629,7 +5824,7 @@
       "entry_mid": 0,
       "stop_loss": 0,
       "tp_levels": [],
-      "tanggal_analisis": "2026-11-29T09:57:34.800Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.642Z",
       "tanggal_hasil_analisis": null,
       "outcome": "PENDING",
       "trigger": "",
@@ -5657,7 +5852,7 @@
       "entry_mid": 0,
       "stop_loss": 0,
       "tp_levels": [],
-      "tanggal_analisis": "2026-11-29T09:57:34.908Z",
+      "tanggal_analisis": "2026-11-29T18:38:44.771Z",
       "tanggal_hasil_analisis": null,
       "outcome": "PENDING",
       "trigger": "",
